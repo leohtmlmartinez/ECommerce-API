@@ -1,0 +1,6 @@
+@StockApi.API_HostAddress = http://localhost:5228
+
+GET {{StockApi.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
